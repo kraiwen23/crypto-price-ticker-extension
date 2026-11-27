@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Crypto Price Ticker</title>
+<style>
+body{font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;width:320px;margin:0;padding:12px;color:#1b1f24;background:#fff}
+h1{font-size:15px;margin:0 0 8px}h2{font-size:13px;margin:14px 0 6px;color:#555;text-transform:uppercase;letter-spacing:.03em}
+table{width:100%;border-collapse:collapse}td{padding:4px 2px;border-bottom:1px solid #eee}td.p{text-align:right;font-variant-numeric:tabular-nums}
+button{font:inherit;border:1px solid #ccd;background:#f6f8fa;border-radius:6px;padding:2px 8px;cursor:pointer}
+button.x{border:0;background:none;color:#999;padding:0 4px}input,select{font:inherit;padding:3px 5px;border:1px solid #ccd;border-radius:6px}
+.row{display:flex;gap:6px;align-items:center;margin-top:6px}.row input{flex:1;min-width:0}.badge{color:#1f6feb;font-weight:600}
+.small{font-size:12px;color:#666}.err{color:#b42318;font-size:12px}a{color:#1f6feb}.links{margin-top:12px;border-top:1px solid #eee;padding-top:8px}
+</style></head>
+<body>
+<h1>🔔 Crypto Price Ticker</h1>
+<table id="watch"></table>
+<div class="row"><input id="addSym" placeholder="Add coin, e.g. DOGE" maxlength="10"><button id="addBtn">Add</button></div>
+<div id="err" class="err"></div>
+<div class="small">Click ★ to show a coin in the toolbar badge. Updates every minute.</div>
+<h2>Price alerts</h2>
+<table id="alerts"></table>
+<div class="row"><input id="aSym" placeholder="BTC" maxlength="10" style="flex:0 0 60px"><select id="aOp"><option value=">">above</option><option value="<">below</option></select><input id="aPrice" type="number" step="any" placeholder="price $"><button id="aBtn">Set</button></div>
+<div class="small">Alerts work while the browser is open.</div>
+<div class="links small">
+📱 Alerts on your phone, even when the browser is closed: <a href="https://t.me/crypto_price_alerts_777_bot?start=ext" target="_blank" rel="noopener">free Telegram bot</a><br>
+📈 <a href="https://crypto-dca-calculator.pages.dev/?utm_source=ext" target="_blank" rel="noopener">DCA calculator</a> ·
+💳 <a href="https://go.salesdoubler.net/in/offer/3024?aid=114404" target="_blank" rel="sponsored noopener">Buy crypto on Paybis</a> <span title="Affiliate link: we may earn a commission at no extra cost to you.">(affiliate)</span>
+</div>
+<script src="prices.js"></script><script src="popup.js"></script>
+</body></html>
