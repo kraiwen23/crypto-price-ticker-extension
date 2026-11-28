@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Crypto Price Ticker & Alerts",
   "short_name": "Crypto Ticker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Live crypto prices in your toolbar badge, a watchlist and price alerts for BTC, ETH, SOL, TON and hundreds of other coins. No account, no tracking.",
   "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
   "action": { "default_popup": "popup.html", "default_title": "Crypto Price Ticker", "default_icon": { "16": "icons/16.png", "32": "icons/32.png" } },
