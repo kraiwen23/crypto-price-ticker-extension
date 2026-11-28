@@ -1,0 +1,20 @@
+{
+ "name": {
+  "en-US": "Crypto Price Ticker & Alerts"
+ },
+ "summary": {
+  "en-US": "Live crypto price in your toolbar badge, a watchlist and price alerts for BTC, ETH, SOL, TON and more. No account."
+ },
+ "description": {
+  "en-US": "See the price of Bitcoin (or any coin you choose) right in your browser toolbar — without opening an exchange.\n\nFeatures:\n• Live price in the toolbar badge, updated every minute\n• Watchlist of up to 30 coins (BTC, ETH, SOL, TON, DOGE, XRP and hundreds more USDT pairs)\n• Price alerts: a desktop notification when a coin goes above or below your price\n• No account, no sign-up, no tracking, no ads\n• Tiny and fast: no remote code, only public market data\n\nNeed alerts on your phone, even when the browser is closed? The popup links to a free Telegram bot with the same alerts.\n\nNo ads and no affiliate links."
+ },
+ "categories": [
+  "alerts-updates"
+ ],
+ "homepage": {
+  "en-US": "https://crypto-alerts-bot.pages.dev/extension/"
+ },
+ "support_url": {
+  "en-US": "https://github.com/kraiwen23/crypto-price-ticker-extension/issues"
+ }
+}
