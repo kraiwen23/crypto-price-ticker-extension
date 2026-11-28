@@ -8,7 +8,7 @@ for BTC, ETH, SOL, TON, DOGE, XRP and hundreds of other USDT pairs. No account, 
 
 ## Features
 - Price of the selected coin in the toolbar badge, refreshed every minute (public Binance / OKX market data)
-- Watchlist with 24h change
+- Watchlist of up to 30 coins with current prices
 - Alerts "above / below price" → desktop notification
 - Need alerts on your phone? The popup links to the free [Telegram price alert bot](https://t.me/crypto_price_alerts_777_bot?start=github)
 
